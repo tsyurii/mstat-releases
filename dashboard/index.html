@@ -115,11 +115,12 @@ function ago(t) {
   return `<span class="${cls}" title="${esc(new Date(t).toLocaleString())}">${txt}</span>`;
 }
 // "V1.2 · 20 kΩ ±45 µA": the hardware revision and the fitted gain resistor
-// with its current range (0.9 V across R_TIA).
+// with its current range (0.9 V across R_TIA). V2 chooses its range per run.
 function hardware(b) {
   const parts = [];
   if (b.hw) parts.push(`V${esc(b.hw)}`);
-  if (b.rtia_kohm) parts.push(`${+b.rtia_kohm} kΩ <span class="muted">±${+(900 / b.rtia_kohm).toPrecision(3)} µA</span>`);
+  if (String(b.hw || '').startsWith('2')) parts.push('8 ranges <span class="muted">1 kΩ – 512 kΩ</span>');
+  else if (b.rtia_kohm) parts.push(`${+b.rtia_kohm} kΩ <span class="muted">±${+(900 / b.rtia_kohm).toPrecision(3)} µA</span>`);
   return parts.join(' · ') || '<span class="muted">?</span>';
 }
 const when = (t) => t ? esc(new Date(t).toLocaleString()) : '';
