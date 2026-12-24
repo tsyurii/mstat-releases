@@ -182,12 +182,12 @@
       }
     ],
     "app": {
-      "version": "1.23.4",
-      "url": "https://github.com/tsyurii/mstat-releases/releases/download/app-1.23.4/mstat-1.23.4.apk",
-      "sha256": "54089e27816004078006765fe7f9feaf49908af43c5d6f7eb236ff65f545875c",
-      "size": 57711767,
-      "date": "2026-10-29",
-      "notes": "Fixed: a collaborator's board connected to a signed-in lab tablet now reports its health (with its own board key, into its own organisation). Includes 1.23.3: no firmware update during a run, a plain message when a board refuses older firmware, Beta shown only to lab staff."
+      "version": "1.24.0",
+      "url": "https://github.com/tsyurii/mstat-releases/releases/download/app-1.24.0/mstat-1.24.0.apk",
+      "sha256": "424a2cd6980de3c11c8cf798144c2593a08ef232bb69cc0b51e19b13972214c6",
+      "size": 60154663,
+      "date": "2026-12-24",
+      "notes": "MSTAT V2 support: 8 current ranges, EIS, OCP, sequences with pause and step editing. MSTAT V1.2 boards keep working with this app. V2 boards are now offered V2 firmware only."
     }
   }
 }
